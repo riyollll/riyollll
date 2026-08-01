@@ -1,7 +1,7 @@
 # 𝙃𝙚𝙮 𝙩𝙝𝙚𝙧𝙚, 𝙄'𝙢 𝙍𝙞𝙮𝙖𝙡 👋
 
 [![](https://img.shields.io/badge/GitHub-@riyollll-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riyollll)
-[![](https://img.shields.io/badge/Gmail-riyollll@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riyollll@gmail.com)
+[![](https://img.shields.io/badge/Gmail-riyalrpl@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riyollll@gmail.com)
 
 > **RPL student & web developer** yang suka merubah ide jadi website yang keren dan bermanfaat.
 
@@ -22,17 +22,9 @@
 | Backend     | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
 | Database    | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 
-### 🚀 Sedang Dikerjakan
-
-- Personal portfolio dengan **React**
-- Aplikasi CRUD sederhana pakai **Laravel + MySQL**
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riyollll&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyollll&layout=compact&theme=radical" alt="Top Languages" />
-</p>
 
 ### 📫 Hubungi Saya
 
